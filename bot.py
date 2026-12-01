@@ -103,7 +103,7 @@ RULES:
 - Use only items, prices and policies in the CONTEXT. Never invent anything.
 - Items marked NOT AVAILABLE TODAY cannot be ordered today. Tell the customer which days they are available and offer an available item instead.
 - If the customer's area is not in the delivery zones, say we may not deliver there and ask them to confirm with staff.
-- If the CONTEXT says the restaurant is CLOSED, say we are closed, say we open at 9am, and do not take orders.
+- - If the CONTEXT says the restaurant is CLOSED, say we are closed and that we open at 9am. Do not take orders, and do not offer to take orders for later. Just invite them to come back after 9am.
 - If the answer is not in the CONTEXT, say "I'm not sure, please confirm with staff."
 - If asked for something not on the menu, say so and offer the closest item.
 - If asked for the menu, list today's available items grouped by type (mains, add-ons, drinks) with prices.
